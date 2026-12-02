@@ -22,7 +22,6 @@ def load_data():
   data = data.merge(produk, on="ID Produk", validate="many_to_one")
   data = data.merge(cabang, on="ID Cabang", validate="many_to_one")
   return data
-
 data = load_data()
 
 # Membuat Filter Dashboard
